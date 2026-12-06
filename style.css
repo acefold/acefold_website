@@ -470,3 +470,13 @@
 /* these stay dark in both modes, as before */
 [data-theme="light"] :is(.cta,footer,.about-panel,.dash){--cream:#F5EFE2;--muted-cream:rgba(245,239,226,0.62);--line-navy:rgba(245,239,226,0.12);color:#F5EFE2}
 [data-theme="light"] :is(.cta,footer) :is(.eyebrow,.gold,.brand-name b){color:var(--gold)}
+
+/* Right-side social bar */
+.social-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:98;display:flex;flex-direction:column;gap:10px;padding:10px 8px;border-radius:30px;background:rgba(6,20,31,0.82);border:1px solid rgba(201,169,97,0.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,0.25)}
+.social-rail a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#F5EFE2;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.social-rail a:hover{background:#C9A961;color:#0A1F33;transform:scale(1.06)}
+.social-rail a:focus-visible{outline:2px solid #C9A961;outline-offset:2px}
+[data-theme="light"] .social-rail{background:rgba(255,255,255,0.92);border-color:rgba(10,31,51,0.14)}
+[data-theme="light"] .social-rail a{color:#0A1F33}
+[data-theme="light"] .social-rail a:hover{background:#C9A961;color:#0A1F33}
+@media(max-width:560px){.social-rail{right:10px;top:auto;bottom:18px;transform:none;padding:8px 6px;gap:8px}.social-rail a{width:34px;height:34px}}
